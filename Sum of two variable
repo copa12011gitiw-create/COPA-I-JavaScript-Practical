@@ -1,0 +1,9 @@
+<html>
+<body>
+<script>
+var a=2,b=7,c;
+c=a+b;
+document.write("Sum of two variable is " +c);
+</script>
+</body>
+</html>
